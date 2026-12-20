@@ -17,9 +17,9 @@ Every statistic in this README is taken directly from the executed notebook outp
 
 ## Dataset Source and Attribution
 
-- **File:** `cardio_train.csv` (semicolon-delimited `;`, original file kept unchanged)
-- **Source:** [Kaggle — Cardiovascular Disease dataset](https://www.kaggle.com/datasets/sulianova/cardiovascular-disease-dataset) (Svetlana Ulianova)
-- **Original shape:** **70,000 rows × 13 columns** (6.94 MB in RAM, 2.81 MB on disk)
+- **File:** `cardio_train.csv`
+- **Source:** [Kaggle — Cardiovascular Disease dataset](https://www.kaggle.com/datasets/sulianova/cardiovascular-disease-dataset)
+- **Original shape:** **70,000 rows × 13 columns** 
 - **Target balance:** `cardio = 0`: **35,021 (50.0%)**, `cardio = 1`: **34,979 (50.0%)** (`49.97%` positive)
 
 ### Original Columns
